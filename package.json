@@ -1,0 +1,15 @@
+{
+  "name": "nodered-ai-connect",
+  "version": "1.0.0",
+  "description": "Servio AI Connect sidecar for Node-RED — self-hosted flow-based automation over the Node-RED Admin REST API.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["servio", "ai-connect", "node-red", "automation", "flows", "iot", "mcp"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2",
+    "node-fetch": "^2.7.0"
+  }
+}
