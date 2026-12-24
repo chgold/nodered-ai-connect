@@ -1,12 +1,21 @@
 {
   "name": "nodered-ai-connect",
-  "version": "1.0.0",
-  "description": "Servio AI Connect sidecar for Node-RED — self-hosted flow-based automation over the Node-RED Admin REST API.",
+  "version": "2.0.0",
+  "description": "Node-RED AI Connect \u2014 Goldnat Servio sidecar for Node-RED: read-only tools over its admin API (flow tabs, nodes, subflows, config nodes, HTTP endpoints, external connections, installed modules, runtime health); logs in with scope read and proves the token cannot write; operator hide-list and redaction; context values never returned. OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
   },
-  "keywords": ["servio", "ai-connect", "node-red", "automation", "flows", "iot", "mcp"],
+  "keywords": [
+    "servio",
+    "ai-connect",
+    "node-red",
+    "automation",
+    "flows",
+    "iot",
+    "mcp"
+  ],
   "license": "MIT",
   "dependencies": {
     "express": "^4.19.2",
